@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Background Decoration Particles -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <header class="glass-header">
+        <h1 class="título">Galería Visual</h1>
+        <p class="subtitulo">Explora momentos a través de imágenes capturadas con esencia.</p>
+    </header>
+
+    <main class="container">
+        <!-- Featured Carousel -->
+        <section class="carousel-container glass-card">
+            <div class="carousel-wrapper">
+                <div class="carousel">
+                    <img class="carousel-slide" src="https://picsum.photos/id/1018/1200/600" alt="Paisaje natural 1">
+                    <img class="carousel-slide" src="https://picsum.photos/id/1015/1200/600" alt="Paisaje natural 2">
+                    <img class="carousel-slide" src="https://picsum.photos/id/1019/1200/600" alt="Paisaje natural 3">
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prev-btn" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn" id="next-btn" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active"></span>
+                <span class="indicator"></span>
+                <span class="indicator"></span>
+            </div>
+        </section>
+
+        <!-- Masonry Grid Gallery -->
+        <section class="gallery">
+            <div class="gallery-item"><img src="https://picsum.photos/id/1018/600/600" alt="Imagen 1"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1015/600/800" alt="Imagen 2"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1019/600/500" alt="Imagen 3"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1020/600/700" alt="Imagen 4"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1021/600/600" alt="Imagen 5"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1022/600/800" alt="Imagen 6"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1023/600/500" alt="Imagen 7"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+            <div class="gallery-item"><img src="https://picsum.photos/id/1024/600/700" alt="Imagen 8"><div class="overlay"><i class="fa-solid fa-expand"></i></div></div>
+        </section>
+    </main>
+
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <button id="music-toggle" class="fab glass-btn" title="Reproducir Música">
+            <i class="fa-solid fa-music"></i>
+        </button>
+        <button id="mode-toggle" class="fab glass-btn" title="Alternar Tema">
+            <i class="fa-solid fa-sun"></i>
+        </button>
+    </div>
+
+    <!-- Hidden audio element -->
+    <audio id="background-music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <!-- Fullscreen Overlay -->
+    <div id="fullscreen-overlay">
+        <button id="close-fullscreen" class="glass-btn" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+        <img id="fullscreen-image" src="" alt="Imagen en pantalla completa">
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
